@@ -1,12 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Three Names, One Secret</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="mystery.css">
     <style>
         #suspicion-display {
@@ -18,7 +21,7 @@
 
 <body>
     <header>
-        <h1>Three Names, One Secret</h1>
+        <h1 class="page-heading">Three Names, One Secret</h1>
 
         <nav>
             <a href="index.html">Home</a> |
@@ -28,38 +31,37 @@
 
     <main>
         <section>
-            <h2 id="scene-title">Your Apartment</h2>
-
-            <p id="character-name">Identity: Your real self</p>
-
-            <p id="scene-text">
-                Three people have died. You know the deaths are
-                connected, but the police do not know who is responsible.
-            </p>
+            <div class="card">
+                <h2 id="scene-title">Your Apartment</h2>
+                <p id="character-name">Identity: Your real self</p>
+                <p id="scene-text">
+                    Three people have died. You know the deaths are
+                    connected, but the police do not know who is responsible.
+                </p>
+            </div>
         </section>
 
         <section>
             <h2>Your Choices</h2>
 
-            <div id="choices-container"></div>
+            <div id="choices-container" class="card"></div>
 
-            <p id="message-display">
-                Your investigation begins now.
-            </p>
+            <p id="message-display">Your investigation begins now.</p>
         </section>
 
         <section>
             <h2>Current Status</h2>
 
-            <p>
-                Suspicion:
-                <strong id="suspicion-display">0</strong>
-            </p>
+            <div class="card">
+                <p>
+                    Suspicion:
+                    <strong id="suspicion-display">0</strong>
+                </p>
 
-            <p>
-                The higher your suspicion, the greater your chance
-                of being identified.
-            </p>
+                <p>
+                    The higher your suspicion, the greater your chance of being identified.
+                </p>
+            </div>
         </section>
 
         <section>
@@ -70,6 +72,7 @@
             </ul>
         </section>
     </main>
+
     <script src="script.js"></script>
 </body>
 </html>
