@@ -201,8 +201,8 @@ const scenes = {
                     pickUpItem("professor diary");
                     messageDisplay.textContent =
                         "The diary contains an entry mentioning a meeting with Frederick McLovin. You have found a clue connecting one of your identities to the investigation.";
-                },
-                nextScene: "university"
+                    updateScene("university");
+                }
             },
             {
                 text: "Conclude the investigation",
