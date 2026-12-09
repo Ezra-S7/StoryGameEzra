@@ -1,6 +1,4 @@
 
-/* 4.1 - CSS Basics */
-
 * {
     box-sizing: border-box;
 }
@@ -26,8 +24,6 @@ h1 {
     font-size: 2rem;
 }
 
-/* 4.2 - Classes */
-
 .tagline {
     font-style: italic;
     font-weight: 600;
@@ -42,8 +38,6 @@ h1 {
     padding-left: 2rem;
 }
 
-/* 4.3 - Box Model */
-
 main {
     width: 90%;
     margin: 1rem auto;
@@ -55,8 +49,6 @@ section, form {
     padding: 1rem;
     margin: 1rem 0;
 }
-
-/* 4.2 - ID selectors */
 
 #inventory-display {
     background-color: #f5f9fd;
@@ -70,8 +62,6 @@ section, form {
     font-size: 1.4rem;
     font-weight: 700;
 }
-
-/* Buttons and links */
 
 button, input[type="submit"] {
     background-color: #17324d;
@@ -90,8 +80,33 @@ header a {
     color: #eaf3fb;
 }
 
-/* Bootstrap form elements */
-
 input, select {
     margin-bottom: 0.5rem;
+}
+
+.game-navbar {
+    background-color: #17324d;
+}
+
+.game-navbar .navbar-brand,
+.game-navbar .nav-link {
+    color: #eaf3fb;
+}
+
+.game-navbar .nav-link:hover,
+.game-navbar .navbar-brand:hover {
+    color: #9bc9ed;
+}
+
+.game-navbar .dropdown-menu {
+    background-color: #eaf3fb;
+}
+
+.game-navbar .dropdown-item {
+    color: #17324d;
+}
+
+.game-navbar .dropdown-item:hover {
+    background-color: #c9e1f5;
+    color: #17324d;
 }
