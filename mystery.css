@@ -1,3 +1,4 @@
+
 body {
     background-color: #eaf3fb;
     color: #17324d;
@@ -17,6 +18,53 @@ h1 {
     color: #eaf3fb;
     font-family: "Playfair Display", Georgia, serif;
     font-size: 2rem;
+}
+
+/* Reusable heading class for all three pages */
+.page-heading {
+    color: #eaf3fb;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    border-bottom: 2px solid #3979a8;
+}
+
+/* Card class used for content sections */
+.card {
+    background-color: #ffffff;
+    color: #17324d;
+    text-align: left;
+    padding: 1rem;
+    border: 2px solid #3979a8;
+    border-radius: 6px;
+    margin: 1rem 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Span styling */
+.tagline {
+    font-style: italic;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ID styling for the inventory */
+#inventory-display {
+    background-color: #f5f9fd;
+    border: 1px solid #3979a8;
+    padding: 1rem 1rem 1rem 2rem;
+    border-radius: 4px;
+}
+
+/* ID styling for the numerical stat */
+#suspicion-display {
+    color: #17324d;
+    font-size: 1.4rem;
+    font-weight: 700;
 }
 
 main {
